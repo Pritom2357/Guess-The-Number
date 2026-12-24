@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Tom</title>
+    <title>Guess the Number</title>
     <link rel="stylesheet" href="style2.css">
 </head>
 <body>
@@ -11,7 +11,7 @@
         <h1>GUESS THE NUMBER</h1>
         <div class="box1">
             <div class="input">
-                <form action="">
+                <form action="" onsubmit="check(userVal); return false;">
                     Input :
                     <input class="input" type="text" id="inputVal">
                 </form>

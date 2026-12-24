@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Guess The Word</title>
+    <title>Guess the Number</title>
     <link rel="stylesheet" href="style1.css">
 </head>
 <body>
@@ -34,7 +34,7 @@
         });
         function openWith()
         {
-            alert(outputValue);
+            alert(outputValue || "Hi! Have a great match!!!");
             window.open("game.html");
         }
         var name = document.getElementById("name").value;
